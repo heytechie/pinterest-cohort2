@@ -127,6 +127,7 @@ input {
 }
 
 .pin img {
+    position: relative;
     width: 100%;
     border-radius: 12px;
     transition: transform 0.3s ease, filter 0.3s ease;
@@ -145,13 +146,49 @@ input {
     transition: opacity 0.3s ease;
 }
 
+
+.overlay2 {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+
 .pin:hover .overlay {
+    opacity: 1;
+}
+
+.pin:hover .overlay2 {
     opacity: 1;
 }
 
 .save {
     background-color: #e60023;
     color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.upload {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.more {
+    background-color: white;
+    color: black;
     border: none;
     padding: 8px 14px;
     border-radius: 20px;
