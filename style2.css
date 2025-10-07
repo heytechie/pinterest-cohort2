@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+#main {
+    position: relative;
+    display: flex;
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: white;
+}
+
+#nav {
+    align-items: center;
+    height: 100%;
+    border: 1px solid rgb(48, 45, 45);
+    display: flex;
+    padding: 15px;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+    justify-content: space-between;
+}
+
+#uppernav {
+    display: flex;
+    flex-direction: column;
+    gap: 38px;
+}
+
+a {
+    font-size: 30px;
+    text-decoration: none;
+    color: black;
+}
+
+.logo {
+    color: red;
+}
+
+a:hover {
+    background-color: #e3e3e3;
+}
+
+#topnav {
+    margin-left: 70px;
+    padding: 18px 10px;
+    height: 70px;
+    background-color: white;
+    z-index: 2;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.input {
+    position: relative;
+    flex: 1;
+}
+
+.input i {
+    position: absolute;
+    left: 10px;
+    top: 11.5px;
+    z-index: 1;
+}
+
+input {
+    position: absolute;
+    display: flex;
+    left: 0;
+    width: 88%;
+    padding: 12px;
+    border-radius: 18px;
+    font-size: 15px;
+    font-weight: 600;
+    background-color: #e1e1e1;
+    border: none;
+}
+
+.profilepic {
+    position: absolute;
+    left: 89%;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#profile i {
+    position: absolute;
+    left: 92%;
+    top: 30px;
+}
+
+
+.grid {
+    margin-right: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.child {
+    column-count: 3;
+    column-gap: 15px;
+    margin-top: 80px;
+    margin-left: 80px;
+}
+
+.pin {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.pin img {
+    width: 100%;
+    border-radius: 12px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.pin:hover img {
+    transform: scale(1.08);
+    filter: brightness(70%);
+}
+
+.overlay {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.pin:hover .overlay {
+    opacity: 1;
+}
+
+.save {
+    background-color: #e60023;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.save:hover {
+    background-color: #ad081b;
+}
